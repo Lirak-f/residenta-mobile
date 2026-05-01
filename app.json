@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Residenta",
+    "slug": "residenta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.residenta.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "entitlements": {
+        "aps-environment": "production"
+      }
+    },
+    "android": {
+      "package": "com.residenta.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#22c55e"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4ebeae64-9ec6-4ebf-a498-31e1fffaf2b1"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/logo.png",
+          "color": "#0D94FE"
+        }
+      ]
+    ],
+    "owner": "lirak-f"
+  }
+}
